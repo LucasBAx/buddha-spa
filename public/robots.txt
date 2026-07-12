@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://id-preview--64573c1c-81e0-4d9e-80c9-11d5f01e654b.lovable.app/sitemap.xml
